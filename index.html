@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Advance Print Portal - Admin</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    body { font-family: Arial, sans-serif; margin:0; background:#f4f6f8; }
+    header { background:#111; color:#fff; padding:15px 30px; }
+    header h1 { margin:0; font-size:22px; }
+    .container { display:flex; }
+    .sidebar { width:220px; background:#222; color:#fff; min-height:100vh; }
+    .sidebar a { display:block; padding:12px 20px; color:#fff; text-decoration:none; border-bottom:1px solid #333; }
+    .sidebar a:hover { background:#ff3c00; }
+    .content { flex:1; padding:25px; }
+    .card { background:#fff; padding:20px; border-radius:8px; box-shadow:0 2px 6px rgba(0,0,0,0.1); margin-bottom:20px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(180px,1fr)); gap:20px; }
+    .service { text-align:center; }
+    .service img { width:80px; height:80px; object-fit:cover; }
+    .btn { background:#ff3c00; color:#fff; padding:8px 14px; border:none; border-radius:5px; cursor:pointer; }
+    .btn:hover { background:#d63200; }
+    table { width:100%; border-collapse:collapse; }
+    table th, table td { padding:10px; border:1px solid #ddd; text-align:left; }
+  </style>
+<script>
+  function showAlert(msg){ alert(msg); }
+  document.addEventListener('DOMContentLoaded', function(){
+    document.querySelectorAll('.btn').forEach(btn=>{
+      btn.addEventListener('click', ()=>{
+        showAlert('Ye demo action hai. Backend connect hone par kaam karega');
+      });
+    });
+  });
+</script>
+</head>
+<body>
+
+<header>
+  <h1>Advance Print Portal – Admin Panel</h1>
+</header>
+
+<div class="container">
+  <div class="sidebar">
+    <a href="#">Dashboard</a>
+    <a href="#">Services</a>
+    <a href="#">Manual Print</a>
+    <a href="#">Orders</a>
+    <a href="#">Users</a>
+    <a href="#">Wallet</a>
+    <a href="#">Settings</a>
+    <a href="#">Logout</a>
+  </div>
+
+  <div class="content">
+
+    <div class="card">
+      <h2>Dashboard</h2>
+      <p>Total Users: 120</p>
+      <p>Today Orders: 35</p>
+      <p>Today Revenue: ₹350</p>
+    </div>
+
+    <div class="card">
+      <h2>Services</h2>
+      <div class="grid">
+        <div class="service">
+          <img src="https://via.placeholder.com/80" />
+          <p>Aadhaar PVC</p>
+          <p>₹10</p>
+          <button class="btn">Edit</button>
+        </div>
+        <div class="service">
+          <img src="https://via.placeholder.com/80" />
+          <p>Voter PVC</p>
+          <p>₹10</p>
+          <button class="btn">Edit</button>
+        </div>
+        <div class="service">
+          <img src="https://via.placeholder.com/80" />
+          <p>PAN PDF</p>
+          <p>₹10</p>
+          <button class="btn">Edit</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Manual Print Upload</h2>
+      <input type="file" />
+      <br><br>
+      <button class="btn">Upload & Print</button>
+    </div>
+
+    <div class="card">
+      <h2>Recent Orders</h2>
+      <table>
+        <tr><th>User</th><th>Service</th><th>Status</th><th>Action</th></tr>
+        <tr><td>Ramesh</td><td>Aadhaar PVC</td><td>Pending</td><td><button class="btn">Approve</button></td></tr>
+        <tr><td>Suresh</td><td>Voter PVC</td><td>Completed</td><td>-</td></tr>
+      </table>
+    </div>
+
+  </div>
+</div>
+
+</body>
+</html>
